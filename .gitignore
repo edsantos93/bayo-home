@@ -1,0 +1,7 @@
+.sites/
+.site-workflow/
+node_modules/
+*.tar.gz
+*.log
+.env*
+qa/
