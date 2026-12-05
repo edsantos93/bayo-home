@@ -11,7 +11,7 @@ from bs4 import BeautifulSoup, NavigableString
 ROOT=Path(__file__).resolve().parents[1]
 DIST=ROOT/'dist'
 BASE='https://edsantos93.github.io/bayo-home/'
-VERSION='site-completo-20261205'
+VERSION='margens-alinhadas-20261205'
 sys.stdout.reconfigure(encoding='utf-8')
 source=json.loads((ROOT/'content/source-pages.json').read_text(encoding='utf-8'))
 settings=json.loads((ROOT/'content/page-settings.json').read_text(encoding='utf-8'))
