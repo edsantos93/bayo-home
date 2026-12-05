@@ -1,1 +1,1 @@
-{"name":"bayo-home","version":"1.0.0","private":true,"description":"Proposta de nova home Bayo","scripts":{"start":"python -m http.server 4173 --bind 127.0.0.1 --directory dist","check":"node --check dist/app.js"}}
+{"name":"bayo-home","version":"2.0.0","private":true,"description":"Apresentação completa Bayo com todas as páginas e noindex","scripts":{"start":"python -m http.server 4173 --bind 127.0.0.1 --directory dist","build":"python tools/build_site.py","check":"node --check dist/app.js","verify":"python tools/verify_site.py"}}

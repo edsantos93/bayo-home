@@ -1,0 +1,220 @@
+{
+  "captured_at": "2026-12-05",
+  "rest_total": 31,
+  "posts_total": 0,
+  "sitemap_total": 31,
+  "additional_link_checks": [
+    {
+      "path": "/canal-de-denuncias",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/canal-de-denuncias/",
+      "bytes": 77443
+    },
+    {
+      "path": "/contato",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/contato/",
+      "bytes": 80664
+    },
+    {
+      "path": "/gambayo",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/gambayo/",
+      "bytes": 80821
+    },
+    {
+      "path": "/guardioes-do-equilibrio",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/guardioes-do-equilibrio/",
+      "bytes": 83198
+    }
+  ],
+  "pages": [
+    {
+      "id": 1953,
+      "path": "/solucoes-inteligentes-em-controle-de-vetores-e-higienizacao/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/solucoes-inteligentes-em-controle-de-vetores-e-higienizacao/"
+    },
+    {
+      "id": 1948,
+      "path": "/controle-de-pragas-no-rio-de-janeiro-para-empresas-bayo/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/controle-de-pragas-no-rio-de-janeiro-para-empresas-bayo/"
+    },
+    {
+      "id": 1945,
+      "path": "/fale-conosco/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/fale-conosco/"
+    },
+    {
+      "id": 1714,
+      "path": "/quem-somos/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/quem-somos/"
+    },
+    {
+      "id": 1692,
+      "path": "/gambayo/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/gambayo/"
+    },
+    {
+      "id": 1587,
+      "path": "/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/"
+    },
+    {
+      "id": 1564,
+      "path": "/contato/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/contato/"
+    },
+    {
+      "id": 1547,
+      "path": "/central-de-denuncias/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/central-de-denuncias/"
+    },
+    {
+      "id": 1541,
+      "path": "/guardioes-do-equilibrio/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/guardioes-do-equilibrio/"
+    },
+    {
+      "id": 1531,
+      "path": "/portal-da-integridade-2/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/portal-da-integridade-2/"
+    },
+    {
+      "id": 1499,
+      "path": "/controle-integrado-de-pragas/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/controle-integrado-de-pragas/"
+    },
+    {
+      "id": 1492,
+      "path": "/consultoria-sanitaria/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/consultoria-sanitaria/"
+    },
+    {
+      "id": 1459,
+      "path": "/manejo/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/manejo/"
+    },
+    {
+      "id": 1448,
+      "path": "/reservatorios/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/reservatorios/"
+    },
+    {
+      "id": 1437,
+      "path": "/descupinizacao-2/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/descupinizacao-2/"
+    },
+    {
+      "id": 1407,
+      "path": "/desinsetizacao-2/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/desinsetizacao-2/"
+    },
+    {
+      "id": 1359,
+      "path": "/desratizacao-2/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/desratizacao-2/"
+    },
+    {
+      "id": 1330,
+      "path": "/nossos-servicos/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/nossos-servicos/"
+    },
+    {
+      "id": 1023,
+      "path": "/politica-de-cookies/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/politica-de-cookies/"
+    },
+    {
+      "id": 1018,
+      "path": "/politica-de-privacidade/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/politica-de-privacidade/"
+    },
+    {
+      "id": 842,
+      "path": "/canal-de-denuncias/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/canal-de-denuncias/"
+    },
+    {
+      "id": 837,
+      "path": "/portal-da-integridade/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/portal-da-integridade/"
+    },
+    {
+      "id": 816,
+      "path": "/pagina-obrigado/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/pagina-obrigado/"
+    },
+    {
+      "id": 505,
+      "path": "/hot_page/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/hot_page/"
+    },
+    {
+      "id": 433,
+      "path": "/sanitizacao-de-ambientes/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/sanitizacao-de-ambientes/"
+    },
+    {
+      "id": 426,
+      "path": "/limpeza-de-reservatorios-de-agua/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/limpeza-de-reservatorios-de-agua/"
+    },
+    {
+      "id": 419,
+      "path": "/desratizacao/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/desratizacao/"
+    },
+    {
+      "id": 412,
+      "path": "/descupinizacao/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/descupinizacao/"
+    },
+    {
+      "id": 401,
+      "path": "/desinsetizacao/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/desinsetizacao/"
+    },
+    {
+      "id": 384,
+      "path": "/cip-controle-integrado-de-pragas/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/cip-controle-integrado-de-pragas/"
+    },
+    {
+      "id": 2,
+      "path": "/home/",
+      "status": 200,
+      "resolved_url": "https://bayo.com.br/home/"
+    }
+  ]
+}

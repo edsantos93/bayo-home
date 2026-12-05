@@ -1,0 +1,648 @@
+[
+  {
+    "source": "http://192.168.1.245:8080/wp-content/uploads/2026/08/2-removebg-preview.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/2-removebg-preview.png",
+    "path": "assets/pages/80f45d54125b.webp",
+    "width": 408,
+    "height": 612,
+    "bytes": 28098,
+    "kind": "image"
+  },
+  {
+    "source": "http://192.168.1.245:8080/wp-content/uploads/2026/08/3-removebg-preview.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/3-removebg-preview.png",
+    "path": "assets/pages/82044aeff7d0.webp",
+    "width": 408,
+    "height": 612,
+    "bytes": 35090,
+    "kind": "image"
+  },
+  {
+    "source": "http://bayo.com.br/wp-content/uploads/2020/05/cropped-logo-13-com-selo-e1721918256118-300x117.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2020/05/cropped-logo-13-com-selo-e1721918256118-300x117.png",
+    "path": "assets/pages/fd7b09a0fda8.webp",
+    "width": 300,
+    "height": 117,
+    "bytes": 12098,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2020/05/Certificacao-ABCVP_Bayo.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2020/05/Certificacao-ABCVP_Bayo.png",
+    "path": "assets/pages/8dcd498dc93f.webp",
+    "width": 190,
+    "height": 143,
+    "bytes": 7624,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2020/05/Certificacao-Anvisa_Bayo.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2020/05/Certificacao-Anvisa_Bayo.png",
+    "path": "assets/pages/f71658a6b03a.webp",
+    "width": 415,
+    "height": 128,
+    "bytes": 8586,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2020/05/Certificacao-CRBio_Bayo.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2020/05/Certificacao-CRBio_Bayo.png",
+    "path": "assets/pages/77d345bb66cc.webp",
+    "width": 226,
+    "height": 94,
+    "bytes": 7082,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2020/05/Certificacao-INEA_Bayo.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2020/05/Certificacao-INEA_Bayo.png",
+    "path": "assets/pages/2eefa8734f8d.webp",
+    "width": 360,
+    "height": 66,
+    "bytes": 10566,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2020/05/Controle-Integrado-de-Pragas-Bayo-1.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2020/05/Controle-Integrado-de-Pragas-Bayo-1.png",
+    "path": "assets/pages/ba7a4a093867.webp",
+    "width": 312,
+    "height": 183,
+    "bytes": 5910,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2020/05/Descupinizacao-Bayo-1.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2020/05/Descupinizacao-Bayo-1.png",
+    "path": "assets/pages/959d926df267.webp",
+    "width": 807,
+    "height": 672,
+    "bytes": 44528,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2020/05/Descupinizacao-Bayo.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2020/05/Descupinizacao-Bayo.png",
+    "path": "assets/pages/faf90d537a52.webp",
+    "width": 312,
+    "height": 183,
+    "bytes": 19332,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2020/05/Desinsetizacao-Bayo-1.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2020/05/Desinsetizacao-Bayo-1.png",
+    "path": "assets/pages/657158af6b48.webp",
+    "width": 312,
+    "height": 183,
+    "bytes": 14868,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2020/05/Desinsetizacao-Bayo-2.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2020/05/Desinsetizacao-Bayo-2.png",
+    "path": "assets/pages/52cba46dd38c.webp",
+    "width": 851,
+    "height": 672,
+    "bytes": 47272,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2020/05/Desratizacao-Bayo.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2020/05/Desratizacao-Bayo.png",
+    "path": "assets/pages/f9a22fb32b91.webp",
+    "width": 312,
+    "height": 183,
+    "bytes": 17072,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2020/05/Favicon.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2020/05/Favicon.png",
+    "path": "assets/pages/d95b8d295d86.webp",
+    "width": 512,
+    "height": 512,
+    "bytes": 20820,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2020/05/Limpeza-de-Caixa-DAgua-Bayo.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2020/05/Limpeza-de-Caixa-DAgua-Bayo.png",
+    "path": "assets/pages/6205bfa9fe77.webp",
+    "width": 312,
+    "height": 183,
+    "bytes": 8600,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2020/05/Sanitizacao-de-Ambientes-Bayo.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2020/05/Sanitizacao-de-Ambientes-Bayo.png",
+    "path": "assets/pages/0786a93190cc.webp",
+    "width": 312,
+    "height": 183,
+    "bytes": 21382,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2020/05/Sanitizacao_Bayo.mp4",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2020/05/Sanitizacao_Bayo.mp4",
+    "path": "assets/pages/a80c17d71cb9.mp4",
+    "bytes": 4960784,
+    "kind": "video"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2020/05/do_bayo-scaled.jpg",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2020/05/do_bayo-scaled.jpg",
+    "path": "assets/pages/b288d33033be.webp",
+    "width": 902,
+    "height": 1400,
+    "bytes": 275560,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2020/05/missao_bayo-300x300.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2020/05/missao_bayo-300x300.png",
+    "path": "assets/pages/8f754dea0c37.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 10928,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2020/05/valores_bayo-300x300.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2020/05/valores_bayo-300x300.png",
+    "path": "assets/pages/dea890ae8f0d.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 7894,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2020/05/visao_bayo-300x300.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2020/05/visao_bayo-300x300.png",
+    "path": "assets/pages/3a550f0b6f27.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 7702,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2021/09/1.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2021/09/1.png",
+    "path": "assets/pages/b851dc8eb079.webp",
+    "width": 1080,
+    "height": 1080,
+    "bytes": 16446,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2021/09/2.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2021/09/2.png",
+    "path": "assets/pages/fadbce373036.webp",
+    "width": 1080,
+    "height": 1080,
+    "bytes": 28360,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2021/09/3.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2021/09/3.png",
+    "path": "assets/pages/d99e7a223705.webp",
+    "width": 1080,
+    "height": 1080,
+    "bytes": 23320,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2021/09/4.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2021/09/4.png",
+    "path": "assets/pages/caed684def85.webp",
+    "width": 1080,
+    "height": 1080,
+    "bytes": 16998,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2021/09/5.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2021/09/5.png",
+    "path": "assets/pages/18420ff45618.webp",
+    "width": 1080,
+    "height": 1080,
+    "bytes": 26490,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2021/09/6.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2021/09/6.png",
+    "path": "assets/pages/07f1c8d9305b.webp",
+    "width": 1080,
+    "height": 1080,
+    "bytes": 36962,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2021/09/7.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2021/09/7.png",
+    "path": "assets/pages/ce7d2666ca80.webp",
+    "width": 1080,
+    "height": 1080,
+    "bytes": 15574,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2021/09/8.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2021/09/8.png",
+    "path": "assets/pages/2b208639f85c.webp",
+    "width": 1080,
+    "height": 1080,
+    "bytes": 14388,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2021/09/Design-sem-nome-1-1024x1024.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2021/09/Design-sem-nome-1-1024x1024.png",
+    "path": "assets/pages/0aff73896580.webp",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 33464,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2021/09/Design-sem-nome-2-768x768.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2021/09/Design-sem-nome-2-768x768.png",
+    "path": "assets/pages/0b943956c181.webp",
+    "width": 768,
+    "height": 768,
+    "bytes": 14546,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2021/09/Design-sem-nome-3-1024x1024.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2021/09/Design-sem-nome-3-1024x1024.png",
+    "path": "assets/pages/60a7a1c42860.webp",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 36678,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2024/01/triangulo-compliance_2-300x300.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2024/01/triangulo-compliance_2-300x300.png",
+    "path": "assets/pages/3e97cc672011.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 18114,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/0-removebg-preview-2-e1787087098217-300x257-1.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/0-removebg-preview-2-e1787087098217-300x257-1.png",
+    "path": "assets/pages/7f2ab6dd6217.webp",
+    "width": 300,
+    "height": 257,
+    "bytes": 13774,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/0-removebg-preview.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/0-removebg-preview.png",
+    "path": "assets/pages/0cab32f3d875.webp",
+    "width": 408,
+    "height": 612,
+    "bytes": 32776,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/1-removebg-preview-1.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/1-removebg-preview-1.png",
+    "path": "assets/pages/10a0320c87de.webp",
+    "width": 408,
+    "height": 612,
+    "bytes": 35294,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/1-removebg-preview-e1786154223606-300x263-1.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/1-removebg-preview-e1786154223606-300x263-1.png",
+    "path": "assets/pages/b869a4f0dcd0.webp",
+    "width": 300,
+    "height": 263,
+    "bytes": 14338,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/1-removebg-preview-e1786154223606.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/1-removebg-preview-e1786154223606.png",
+    "path": "assets/pages/c3f011d30dd0.webp",
+    "width": 408,
+    "height": 357,
+    "bytes": 23578,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/1_descupinizacao-300x300-1.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/1_descupinizacao-300x300-1.png",
+    "path": "assets/pages/42d5383ea71a.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 19108,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/1_descupinizacao-768x768-1.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/1_descupinizacao-768x768-1.png",
+    "path": "assets/pages/1be25ab9a9aa.webp",
+    "width": 768,
+    "height": 768,
+    "bytes": 55040,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/2-removebg-preview-1.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/2-removebg-preview-1.png",
+    "path": "assets/pages/197f0e7c29f2.webp",
+    "width": 408,
+    "height": 612,
+    "bytes": 28098,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/2_Desratizacao-300x300-1.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/2_Desratizacao-300x300-1.png",
+    "path": "assets/pages/cd89c11c75f5.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 11966,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/2_Desratizacao-768x768-1.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/2_Desratizacao-768x768-1.png",
+    "path": "assets/pages/c2955f4b5dec.webp",
+    "width": 768,
+    "height": 768,
+    "bytes": 31282,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/3-removebg-preview.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/3-removebg-preview.png",
+    "path": "assets/pages/82044aeff7d0.webp",
+    "width": 408,
+    "height": 612,
+    "bytes": 35090,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/3_desinsetizacao-300x300-1.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/3_desinsetizacao-300x300-1.png",
+    "path": "assets/pages/c8b4a99f3f18.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 16192,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/3_desinsetizacao-768x768-1.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/3_desinsetizacao-768x768-1.png",
+    "path": "assets/pages/4341cf42a442.webp",
+    "width": 768,
+    "height": 768,
+    "bytes": 43932,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/4_limpeza_reservatorios-300x300-1.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/4_limpeza_reservatorios-300x300-1.png",
+    "path": "assets/pages/eb1e54c2590d.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 12598,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/4_limpeza_reservatorios-768x768-1.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/4_limpeza_reservatorios-768x768-1.png",
+    "path": "assets/pages/de42028de88f.webp",
+    "width": 768,
+    "height": 768,
+    "bytes": 33326,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/5_manejo2-300x300-1.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/5_manejo2-300x300-1.png",
+    "path": "assets/pages/0fdc5207603e.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 13726,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/5_manejo2-768x768-1.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/5_manejo2-768x768-1.png",
+    "path": "assets/pages/84355ac5a977.webp",
+    "width": 768,
+    "height": 768,
+    "bytes": 36534,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/6_consultoria-300x300-1.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/6_consultoria-300x300-1.png",
+    "path": "assets/pages/55f5388643ca.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 13126,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/6_consultoria-768x768-1.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/6_consultoria-768x768-1.png",
+    "path": "assets/pages/6532a0227d26.webp",
+    "width": 768,
+    "height": 768,
+    "bytes": 34592,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/7_controle_integrado-300x300-1.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/7_controle_integrado-300x300-1.png",
+    "path": "assets/pages/8ebd6b4f3a22.webp",
+    "width": 300,
+    "height": 300,
+    "bytes": 13238,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/7_controle_integrado-768x768-1.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/7_controle_integrado-768x768-1.png",
+    "path": "assets/pages/29972aaaae5c.webp",
+    "width": 768,
+    "height": 768,
+    "bytes": 35150,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/Certificacao-ABCVP_Bayo.webp",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/Certificacao-ABCVP_Bayo.webp",
+    "path": "assets/pages/465bf1b0a7e3.webp",
+    "width": 190,
+    "height": 143,
+    "bytes": 6550,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/Certificacao-Anvisa_Bayo-1.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/Certificacao-Anvisa_Bayo-1.png",
+    "path": "assets/pages/9d51c4009b79.webp",
+    "width": 415,
+    "height": 128,
+    "bytes": 8586,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/Certificacao-Anvisa_Bayo.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/Certificacao-Anvisa_Bayo.png",
+    "path": "assets/pages/f86fb66bc70d.webp",
+    "width": 415,
+    "height": 128,
+    "bytes": 8586,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/Certificacao-CRBio_Bayo-1.webp",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/Certificacao-CRBio_Bayo-1.webp",
+    "path": "assets/pages/65d18cca76e2.webp",
+    "width": 226,
+    "height": 94,
+    "bytes": 6492,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/Certificacao-CRBio_Bayo.webp",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/Certificacao-CRBio_Bayo.webp",
+    "path": "assets/pages/644fb354a974.webp",
+    "width": 226,
+    "height": 94,
+    "bytes": 6492,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/Certificacao-INEA_Bayo.webp",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/Certificacao-INEA_Bayo.webp",
+    "path": "assets/pages/dd9cb51471a9.webp",
+    "width": 360,
+    "height": 66,
+    "bytes": 9558,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/beneficios_certificado.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/beneficios_certificado.png",
+    "path": "assets/pages/bba4e3a4dd28.webp",
+    "width": 745,
+    "height": 800,
+    "bytes": 15060,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/beneficios_equipe.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/beneficios_equipe.png",
+    "path": "assets/pages/626beea6c91b.webp",
+    "width": 712,
+    "height": 800,
+    "bytes": 20560,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/beneficios_humanizados.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/beneficios_humanizados.png",
+    "path": "assets/pages/08aa11358f40.webp",
+    "width": 800,
+    "height": 800,
+    "bytes": 29938,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/beneficios_supervisao.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/beneficios_supervisao.png",
+    "path": "assets/pages/340689478156.webp",
+    "width": 759,
+    "height": 800,
+    "bytes": 39782,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/cropped-logo_bayo_horizontal-scaled-2.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/cropped-logo_bayo_horizontal-scaled-2.png",
+    "path": "assets/pages/0606710f059d.webp",
+    "width": 1400,
+    "height": 445,
+    "bytes": 61110,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/depoimento.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/depoimento.png",
+    "path": "assets/pages/026651c90635.webp",
+    "width": 649,
+    "height": 166,
+    "bytes": 17014,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/ibama-300x259-1-150x150-1.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/ibama-300x259-1-150x150-1.png",
+    "path": "assets/pages/c5155902771f.webp",
+    "width": 150,
+    "height": 150,
+    "bytes": 6264,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/monica-683x1024.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/monica-683x1024.png",
+    "path": "assets/pages/9a603963d44d.webp",
+    "width": 683,
+    "height": 1024,
+    "bytes": 63646,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/08/triangulo-compliance-1024x1015.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/08/triangulo-compliance-1024x1015.png",
+    "path": "assets/pages/d990fc58df81.webp",
+    "width": 1024,
+    "height": 1015,
+    "bytes": 68714,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/09/0-e1788350973654.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/09/0-e1788350973654.png",
+    "path": "assets/pages/85e05f32dd7a.webp",
+    "width": 1024,
+    "height": 865,
+    "bytes": 126810,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/09/1.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/09/1.png",
+    "path": "assets/pages/ef0da3b79ffc.webp",
+    "width": 933,
+    "height": 1400,
+    "bytes": 196714,
+    "kind": "image"
+  },
+  {
+    "source": "https://bayo.com.br/wp-content/uploads/2026/09/folha.png",
+    "public_source": "https://bayo.com.br/wp-content/uploads/2026/09/folha.png",
+    "path": "assets/pages/70812d550afc.webp",
+    "width": 512,
+    "height": 512,
+    "bytes": 5898,
+    "kind": "image"
+  }
+]

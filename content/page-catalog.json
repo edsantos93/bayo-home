@@ -1,0 +1,182 @@
+[
+  {
+    "slug": "solucoes-inteligentes-em-controle-de-vetores-e-higienizacao",
+    "route": "/solucoes-inteligentes-em-controle-de-vetores-e-higienizacao/",
+    "title": "Controle de vetores e higienização no Rio de Janeiro",
+    "group": "corporate"
+  },
+  {
+    "slug": "controle-de-pragas-no-rio-de-janeiro-para-empresas-bayo",
+    "route": "/controle-de-pragas-no-rio-de-janeiro-para-empresas-bayo/",
+    "title": "Controle de pragas para empresas no Rio de Janeiro",
+    "group": "corporate-empty"
+  },
+  {
+    "slug": "fale-conosco",
+    "route": "/fale-conosco/",
+    "title": "Contato e orçamento Bayo",
+    "group": "contact"
+  },
+  {
+    "slug": "quem-somos",
+    "route": "/quem-somos/",
+    "title": "Conheça a Bayo: saúde ambiental no Rio de Janeiro",
+    "group": "about"
+  },
+  {
+    "slug": "gambayo",
+    "route": "/gambayo/",
+    "title": "Gambayo: o mascote da Bayo",
+    "group": "mascot"
+  },
+  {
+    "slug": "contato",
+    "route": "/contato/",
+    "title": "Fale com a Bayo no Rio de Janeiro",
+    "group": "contact"
+  },
+  {
+    "slug": "central-de-denuncias",
+    "route": "/central-de-denuncias/",
+    "title": "Central de Denúncias Bayo",
+    "group": "report"
+  },
+  {
+    "slug": "guardioes-do-equilibrio",
+    "route": "/guardioes-do-equilibrio/",
+    "title": "Bayo: Guardiões do Equilíbrio Natural",
+    "group": "institutional"
+  },
+  {
+    "slug": "portal-da-integridade-2",
+    "route": "/portal-da-integridade-2/",
+    "title": "Portal da Integridade Bayo",
+    "group": "integrity"
+  },
+  {
+    "slug": "controle-integrado-de-pragas",
+    "route": "/controle-integrado-de-pragas/",
+    "title": "Controle integrado de pragas no Rio de Janeiro",
+    "group": "service"
+  },
+  {
+    "slug": "consultoria-sanitaria",
+    "route": "/consultoria-sanitaria/",
+    "title": "Consultoria sanitária no Rio de Janeiro",
+    "group": "service"
+  },
+  {
+    "slug": "manejo",
+    "route": "/manejo/",
+    "title": "Manejo de pombos, gambás e morcegos no Rio de Janeiro",
+    "group": "service"
+  },
+  {
+    "slug": "reservatorios",
+    "route": "/reservatorios/",
+    "title": "Limpeza de caixas d’água e reservatórios no Rio de Janeiro",
+    "group": "service"
+  },
+  {
+    "slug": "descupinizacao-2",
+    "route": "/descupinizacao-2/",
+    "title": "Descupinização no Rio de Janeiro",
+    "group": "service"
+  },
+  {
+    "slug": "desinsetizacao-2",
+    "route": "/desinsetizacao-2/",
+    "title": "Dedetização e desinsetização no Rio de Janeiro",
+    "group": "service"
+  },
+  {
+    "slug": "desratizacao-2",
+    "route": "/desratizacao-2/",
+    "title": "Desratização no Rio de Janeiro",
+    "group": "service"
+  },
+  {
+    "slug": "nossos-servicos",
+    "route": "/nossos-servicos/",
+    "title": "Serviços de controle de pragas no Rio de Janeiro",
+    "group": "services"
+  },
+  {
+    "slug": "politica-de-cookies",
+    "route": "/politica-de-cookies/",
+    "title": "Política de cookies da Bayo",
+    "group": "legal"
+  },
+  {
+    "slug": "politica-de-privacidade",
+    "route": "/politica-de-privacidade/",
+    "title": "Política de privacidade da Bayo",
+    "group": "legal"
+  },
+  {
+    "slug": "canal-de-denuncias",
+    "route": "/canal-de-denuncias/",
+    "title": "Canal de Denúncias Bayo",
+    "group": "report"
+  },
+  {
+    "slug": "portal-da-integridade",
+    "route": "/portal-da-integridade/",
+    "title": "Integridade e governança na Bayo",
+    "group": "integrity"
+  },
+  {
+    "slug": "pagina-obrigado",
+    "route": "/pagina-obrigado/",
+    "title": "Obrigado pelo interesse na Bayo",
+    "group": "thanks"
+  },
+  {
+    "slug": "hot_page",
+    "route": "/hot_page/",
+    "title": "Publicação institucional da Bayo",
+    "group": "document"
+  },
+  {
+    "slug": "sanitizacao-de-ambientes",
+    "route": "/sanitizacao-de-ambientes/",
+    "title": "Sanitização de ambientes no Rio de Janeiro",
+    "group": "service"
+  },
+  {
+    "slug": "limpeza-de-reservatorios-de-agua",
+    "route": "/limpeza-de-reservatorios-de-agua/",
+    "title": "Limpeza de reservatórios de água no Rio de Janeiro",
+    "group": "service"
+  },
+  {
+    "slug": "desratizacao",
+    "route": "/desratizacao/",
+    "title": "Controle de ratos no Rio de Janeiro",
+    "group": "service"
+  },
+  {
+    "slug": "descupinizacao",
+    "route": "/descupinizacao/",
+    "title": "Controle de cupins no Rio de Janeiro",
+    "group": "service"
+  },
+  {
+    "slug": "desinsetizacao",
+    "route": "/desinsetizacao/",
+    "title": "Desinsetização no Rio de Janeiro",
+    "group": "service"
+  },
+  {
+    "slug": "cip-controle-integrado-de-pragas",
+    "route": "/cip-controle-integrado-de-pragas/",
+    "title": "CIP: controle integrado de pragas no Rio de Janeiro",
+    "group": "service"
+  },
+  {
+    "slug": "home",
+    "route": "/home/",
+    "title": "Controle de vetores e pragas urbanas no Rio de Janeiro",
+    "group": "legacyhome"
+  }
+]
