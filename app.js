@@ -18,7 +18,8 @@ document.addEventListener('keydown', e => {
 const dialog = document.querySelector('#budget-dialog');
 const form = document.querySelector('#budget-form');
 let dialogOpener;
-document.querySelectorAll('[data-budget]').forEach(button => button.addEventListener('click', () => {
+document.querySelectorAll('[data-budget]').forEach(button => button.addEventListener('click', event => {
+  event.preventDefault();
   dialogOpener = button;
   if(button.dataset.choice) form.elements.servico.value = button.dataset.choice;
   if(button.dataset.environment) form.elements.ambiente.value = button.dataset.environment;
@@ -34,7 +35,7 @@ dialog.addEventListener('close', () => dialogOpener?.focus());
 form.addEventListener('submit', e => {
   e.preventDefault();
   const data = new FormData(form);
-  const message=`Olá, Bayo! Gostaria de conversar sobre ${data.get('servico').toLowerCase()}. Ambiente: ${data.get('ambiente').toLowerCase()}. Vim pela proposta de nova home.`;
+  const message=`Olá, Bayo! Gostaria de conversar sobre ${data.get('servico').toLowerCase()}. Ambiente: ${data.get('ambiente').toLowerCase()}. Vim pela apresentação do site.`;
   window.open(`https://wa.me/5521978734797?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
 });
 
@@ -60,4 +61,24 @@ document.querySelectorAll('[data-service]').forEach(button => button.addEventLis
     document.querySelector('#service-label').textContent=label;
     document.querySelector('#service-highlight').innerHTML=heading;
   }
+}));
+
+const dropdowns = [...document.querySelectorAll('.nav-dropdown')];
+dropdowns.forEach(details => details.addEventListener('toggle', () => {
+  if(details.open) dropdowns.forEach(other => {if(other !== details) other.open=false;});
+}));
+document.addEventListener('click', event => {
+  if(!event.target.closest('.nav-dropdown')) dropdowns.forEach(details => details.open=false);
+});
+document.addEventListener('keydown', event => {
+  if(event.key==='Escape') dropdowns.forEach(details => {
+    if(details.open){details.open=false;details.querySelector('summary').focus();}
+  });
+});
+document.querySelectorAll('[data-inline-contact]').forEach(contactForm => contactForm.addEventListener('submit', event => {
+  event.preventDefault();
+  const data=new FormData(contactForm);
+  const note=String(data.get('mensagem') || '').trim();
+  const text=`Olá, Bayo! Gostaria de conversar sobre ${data.get('servico')}. Ambiente: ${data.get('ambiente')}.${note ? ' Minha necessidade: '+note : ''} Vim pela apresentação do site.`;
+  window.open(`https://wa.me/5521978734797?text=${encodeURIComponent(text)}`,'_blank','noopener,noreferrer');
 }));
